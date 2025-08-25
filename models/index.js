@@ -12,7 +12,7 @@ const initializeModels = async () => {
     
     // Sync all models
     console.log('🔄 Syncing all models...');
-    await sequelize.sync({ alter: true });
+    await sequelize.sync({ alter: true,  force : false});
     console.log('✅ All models synced successfully');
     
     return true;

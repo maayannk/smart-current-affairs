@@ -8,6 +8,7 @@ initializeModels().then(() => {
   console.log('Models initialized');
 });
 
+require('dotenv').config();
 app.use(express.json());
 
 const { testConnection } = require('./config/db_config');
